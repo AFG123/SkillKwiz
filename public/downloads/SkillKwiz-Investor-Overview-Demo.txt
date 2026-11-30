@@ -1,0 +1,21 @@
+SKILLKWIZ INVESTOR OVERVIEW
+DEMO DOCUMENT - For website demonstration only
+
+Overview
+SkillKwiz is presented as a skills assessment platform that helps employers
+evaluate candidates and review results during hiring.
+
+Illustrative product workflow
+1. An employer defines the skills required for a role.
+2. A candidate completes an assessment.
+3. The employer reviews a report to support a hiring decision.
+
+Potential areas of interest
+- Assessment design and delivery
+- Candidate experience
+- Reporting and employer workflows
+- Security and data handling
+
+No financial results, forecasts, funding terms, or investment offer are
+provided in this demonstration document. Contact SkillKwiz for official
+company and investor information.

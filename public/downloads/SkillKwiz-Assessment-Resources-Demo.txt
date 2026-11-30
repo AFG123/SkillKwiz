@@ -1,0 +1,21 @@
+SKILLKWIZ ASSESSMENT RESOURCES
+DEMO DOCUMENT - For website demonstration only
+
+Getting started
+1. Choose the skills and job family relevant to the role.
+2. Invite the candidate to complete an assessment.
+3. Review the skill scores and supporting report.
+4. Use the results alongside interviews and work samples.
+
+Example skill areas
+- Software development: programming, debugging, and code review.
+- Data analysis: SQL, interpretation, and data quality.
+- Professional skills: communication, problem solving, and teamwork.
+
+Example assessment plan
+Role: Junior Backend Developer
+Skills: JavaScript, REST APIs, SQL
+Suggested duration: 45 minutes
+Format: Multiple choice questions and practical scenarios
+
+This is illustrative content. No live assessment or candidate data is included.

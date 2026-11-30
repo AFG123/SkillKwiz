@@ -1,0 +1,24 @@
+SKILLKWIZ SAMPLE ASSESSMENT REPORT
+DEMO REPORT - Fictional candidate and illustrative scores
+
+Candidate: Alex Sample
+Assessment: Junior Backend Developer Skills
+Assessment date: 15 November 2026
+Duration: 45 minutes
+
+Skill results
+JavaScript fundamentals       18 / 20   90%
+REST API design               16 / 20   80%
+SQL queries                   17 / 20   85%
+Problem solving               16 / 20   80%
+
+Overall score: 67 / 80 (84%)
+
+Summary
+The fictional candidate demonstrates strong JavaScript fundamentals and
+sound SQL knowledge. The sample REST API answers cover common endpoint
+design and error-handling scenarios. A follow-up practical exercise could
+explore testing and database performance in more detail.
+
+These results are examples only. They do not represent a real person,
+verified assessment, employment recommendation, or official SkillKwiz report.
